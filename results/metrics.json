@@ -1,0 +1,87 @@
+{
+  "data": {
+    "hosts": 219036,
+    "phishing": 84244,
+    "legitimate": 134792,
+    "registered_domains": 175451
+  },
+  "naive": {
+    "test": {
+      "accuracy": 0.9973,
+      "precision": 0.9999,
+      "recall": 0.9938,
+      "f1": 0.9968,
+      "roc_auc": 0.9993
+    },
+    "popular_site_false_alarm_rate": 0.9927,
+    "popular_site_false_alarm_rate_www_form": 0.0007,
+    "probes": {
+      "https://accounts.google.com/signin": 1.0,
+      "https://github.com/arxan99": 1.0,
+      "https://en.wikipedia.org/wiki/Phishing": 0.906,
+      "http://example.com": 1.0,
+      "https://www.amazon.in/gp/cart": 0.779,
+      "https://onlinesbi.sbi/": 0.976
+    }
+  },
+  "host_only": {
+    "test_logistic_regression": {
+      "accuracy": 0.8908,
+      "precision": 0.9412,
+      "recall": 0.8173,
+      "f1": 0.8749,
+      "roc_auc": 0.9416
+    },
+    "test_xgboost": {
+      "accuracy": 0.8857,
+      "precision": 0.9658,
+      "recall": 0.7829,
+      "f1": 0.8648,
+      "roc_auc": 0.9293
+    },
+    "test": {
+      "accuracy": 0.8992,
+      "precision": 0.9712,
+      "recall": 0.8083,
+      "f1": 0.8823,
+      "roc_auc": 0.9463
+    },
+    "popular_site_false_alarm_rate": 0.1661,
+    "popular_subdomain_false_alarm_rate": 0.8678
+  },
+  "augmented": {
+    "extra_legitimate_hosts": 134241,
+    "test": {
+      "accuracy": 0.8603,
+      "precision": 0.9958,
+      "recall": 0.7039,
+      "f1": 0.8248,
+      "roc_auc": 0.9339
+    },
+    "popular_site_false_alarm_rate": 0.0086,
+    "popular_subdomain_false_alarm_rate": 0.001
+  },
+  "shipped": {
+    "threshold": 0.5479,
+    "test": {
+      "accuracy": 0.8533,
+      "precision": 0.9977,
+      "recall": 0.6876,
+      "f1": 0.8141,
+      "roc_auc": 0.9337
+    },
+    "test_hosts_allowlisted": 262,
+    "phishing_hosts_wrongly_allowlisted": 18,
+    "popular_site_false_alarm_rate": 0.0052,
+    "popular_subdomain_false_alarm_rate": 0.0008,
+    "recall_by_threshold": {
+      "0.30": 0.7747,
+      "0.50": 0.7039,
+      "0.55": 0.6876
+    }
+  },
+  "final_model": {
+    "threshold": 0.5764,
+    "training_hosts": 353277
+  }
+}
